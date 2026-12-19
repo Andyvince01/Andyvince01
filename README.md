@@ -22,7 +22,7 @@
 
 <img align="right" src="https://github.com/Gapur/Gapur/blob/main/assets/coding.gif?raw=true" width="230"/>
 
-I'm a **Ph.D. candidate in Computer Engineering** at the **University of Salerno** and an **AI Software Engineer** at **A.I. Tech**, working across the full lifecycle of computer vision systems — from research and model design to real-time deployment on edge hardware.
+I'm a **Ph.D. student in Computer Engineering** at the **University of Salerno** and an **AI Software Engineer** at **A.I. Tech**, working across the full lifecycle of computer vision systems — from research and model design to real-time deployment on edge hardware.
 
 My work spans **zero-shot & foundation-model-based vision**, **agentic AI for video surveillance**, and efficient inference with **TensorRT, OpenVINO & ONNX Runtime** on heterogeneous hardware.
 
